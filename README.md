@@ -1,0 +1,13 @@
+# montrer
+
+This repo is for tracking any issues and user feedback for the `montrer` app: https://montrer.org
+
+Note that the app is currently still in its early alpha, although it already contains a LOT of features. Some features I still work on or have planned:
+- Not only 100% SVG support for display, but also for _editing_ vector graphics. E.g. gradients (already possible, even freeform gradients like Illustrator) etc.
+  - Layer blending modes (e.g. "Multiply", "Lighten" etc.)
+  - Filters like Gaussian blur, Curves, Levels, etc.
+- PDF export
+- File migrations of old schema files such that we can open presentations created with older versions of `montrer`.
+- Agents should be able to write iFrames with custom HTML into the presentation and also let users interact with them and hook into the normal presentation flow (when the user clicks on `Next slide`).
+- Animations beyond morph transitions, e.g. to show individual elements one after the other on a slide or to highlight parts with an underline, backdrop etc.
+- And lots of UI improvements!
