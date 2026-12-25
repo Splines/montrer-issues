@@ -1,6 +1,6 @@
 # montrer
 
-This repo is for tracking any issues and user feedback for the `montrer` app: https://montrer.org
+This repo is for tracking any issues and user feedback for the `montrer` app, while it is still closed source (I plan to open-source it): https://montrer.org
 
 Note that the app is currently still in its early alpha, although it already contains a LOT of features. Some features I still work on or have planned:
 - Not only 100% SVG support for display, but also for _editing_ vector graphics. E.g. gradients (already possible, even freeform gradients like Illustrator) etc.
